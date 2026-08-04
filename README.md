@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Shezy — Developer Portfolio
 
-## Getting Started
+Personal portfolio built with **Next.js 16** (App Router), **TypeScript** (strict), and **Tailwind CSS v4**. Fully static (SSG), deployable to Vercel as-is.
 
-First, run the development server:
+## Getting started
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # production build (all pages prerendered)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Editing content (no component changes needed)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+All copy and data live in [`data/`](data):
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| File | What it controls |
+| --- | --- |
+| `data/site.ts` | Name, role, hero copy, about paragraphs, stats, email, social links, footer note, **production URL** |
+| `data/projects.ts` | The six project cards + their detail pages (`/projects/<slug>`) |
+| `data/skills.ts` | The three skill-group cards |
+| `data/experience.ts` | Experience section roles & highlights |
 
-## Learn More
+Types for all of the above are in `data/types.ts`.
 
-To learn more about Next.js, take a look at the following resources:
+### Adding real images
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Drop screenshots into `public/images/projects/` (e.g. `castle-auction.png`).
+2. Set `image: "/images/projects/castle-auction.png"` on the project in `data/projects.ts`.
+3. For the portrait, set `about.portrait` in `data/site.ts` (e.g. `/images/portrait.jpg`).
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Until an image is set, the design's striped placeholder is shown. `liveUrl` / `githubUrl` buttons appear automatically once filled in.
 
-## Deploy on Vercel
+### Before deploying
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Update `url` in `data/site.ts` to your real domain — it drives the sitemap, robots.txt, canonical URLs, and Open Graph tags.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Theming
+
+All colors are CSS variables in [`app/globals.css`](app/globals.css) (`:root` = light, `.dark` = dark), mapped to Tailwind utilities via `@theme`. Change the variables to retheme the whole site. Dark mode uses `next-themes`: system preference by default, manual toggle persisted in localStorage.
+
+## Structure
+
+```
+app/                  routes: home, projects/[slug], 404, sitemap, robots
+components/ui/        reusable primitives (pill buttons, chips, cards, toggle)
+components/sections/  page sections (navbar, hero, work, skills, about, …)
+data/                 all editable content (typed)
+lib/                  utilities
+```
