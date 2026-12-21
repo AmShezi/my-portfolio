@@ -107,9 +107,9 @@ export const projects: Project[] = [
       "Real-estate MLS exchange platform for agents — synced listings, advanced search, and lead management in a single workspace.",
     longDescription: [
       "XChangeMLS streamlines how agents and clients work with MLS data: an agent web portal for listing management, a client portal for browsing, and a dedicated data server keeping everything in sync.",
-      "The frontend is built with Next.js on top of Supabase (PostgreSQL, Auth, Realtime) and Node.js services, with RESO certification work underway for seamless industry data exchange.",
+      "Built with Next.js on the frontend and Node.js REST APIs over MongoDB on the backend, with RESO certification work underway for seamless industry data exchange.",
     ],
-    techStack: ["Next.js", "Supabase (PostgreSQL)", "Node.js"],
+    techStack: ["Next.js", "MongoDB", "Node.js", "REST APIs"],
     features: [
       "Agent web portal for listing management",
       "Client web portal for browsing MLS data",
