@@ -25,8 +25,11 @@ export function ProjectImage({
   sizes,
   priority,
 }: ProjectImageProps) {
+  // Screenshots are captured at 16:9, so both frames use that ratio and show
+  // the whole image. `object-top` keeps the site's header in view if an image
+  // with a different ratio is ever dropped in.
   const shape =
-    variant === "card" ? "h-[200px] rounded-xl" : "aspect-video rounded-[20px]";
+    variant === "card" ? "aspect-video rounded-xl" : "aspect-video rounded-[20px]";
 
   if (!image) {
     return (
@@ -54,7 +57,7 @@ export function ProjectImage({
         fill
         sizes={sizes ?? "(max-width: 768px) 100vw, 480px"}
         priority={priority}
-        className="object-cover"
+        className="object-cover object-top"
       />
     </div>
   );

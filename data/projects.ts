@@ -29,8 +29,8 @@ export const projects: Project[] = [
     ],
     liveUrl: "https://knitworkapp.com",
     // githubUrl: "https://github.com/…",
-    image: "/images/projects/knitwork.jpg",
-    imageAlt: "Knit homepage — AI that keeps the work clear, quiet, and moving",
+    image: "/images/projects/knit-landing.jpg",
+    imageAlt: "Knit homepage — team communication with serendipity built in",
   },
   {
     title: "BridgeGate Utilities",
@@ -51,7 +51,7 @@ export const projects: Project[] = [
     ],
     liveUrl: "https://bridgegateutilities.com",
     // githubUrl: "https://github.com/…",
-    image: "/images/projects/bridgegate-utilities.jpg",
+    image: "/images/projects/bridgegate-utilities-landing.jpg",
     imageAlt: "BridgeGate CRM sign-in screen",
   },
   {
@@ -73,8 +73,8 @@ export const projects: Project[] = [
     ],
     liveUrl: "https://sabil.ly",
     // githubUrl: "https://github.com/…",
-    image: "/images/projects/sabil.jpg",
-    imageAlt: "Darb Assabil homepage — We ship to the world",
+    image: "/images/projects/sabil-landing.jpg",
+    imageAlt: "Darb Assabil homepage — Formula 1-speed logistics hero",
   },
   {
     title: "Best London Chauffeurs",
@@ -95,7 +95,7 @@ export const projects: Project[] = [
     ],
     liveUrl: "https://bestlondonchauffeurs.co.uk",
     // githubUrl: "https://github.com/…",
-    image: "/images/projects/best-london-chauffeurs.jpg",
+    image: "/images/projects/best-london-chauffeurs-landing.jpg",
     imageAlt:
       "Best London Chauffeurs homepage with booking form and luxury car hero",
   },
@@ -107,9 +107,9 @@ export const projects: Project[] = [
       "Real-estate MLS exchange platform for agents — synced listings, advanced search, and lead management in a single workspace.",
     longDescription: [
       "XChangeMLS streamlines how agents and clients work with MLS data: an agent web portal for listing management, a client portal for browsing, and a dedicated data server keeping everything in sync.",
-      "The frontend is built with Next.js on top of Supabase (PostgreSQL, Auth, Realtime) and Node.js services, with RESO certification work underway for seamless industry data exchange.",
+      "Built with Next.js on the frontend and Node.js REST APIs over MongoDB on the backend, with RESO certification work underway for seamless industry data exchange.",
     ],
-    techStack: ["Next.js", "Supabase (PostgreSQL)", "Node.js"],
+    techStack: ["Next.js", "MongoDB", "Node.js", "REST APIs"],
     features: [
       "Agent web portal for listing management",
       "Client web portal for browsing MLS data",
@@ -118,8 +118,8 @@ export const projects: Project[] = [
     ],
     liveUrl: "https://xchangemls.com",
     // githubUrl: "https://github.com/…",
-    image: "/images/projects/xchangemls.jpg",
-    imageAlt: "XChangeMLS launch page with product roadmap",
+    image: "/images/projects/xchangemls-landing.jpg",
+    imageAlt: "XChangeMLS homepage — Africa's real estate marketplace with property search",
   },
   {
     title: "Castle Auction",
@@ -148,8 +148,8 @@ export const projects: Project[] = [
     ],
     liveUrl: "https://castle-auction.com",
     // githubUrl: "https://github.com/…",
-    image: "/images/projects/castle-auction.jpg",
-    imageAlt: "The Castle Auctions homepage with live bidding hero",
+    image: "/images/projects/castle-auction-landing.jpg",
+    imageAlt: "The Castle Auctions homepage — Where value is revealed",
   },
   {
     title: "Stickball Dashboard",
