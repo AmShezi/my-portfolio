@@ -1,15 +1,14 @@
 import { site } from "@/data/site";
-import { Container } from "@/components/ui/container";
 
 export function Footer() {
   return (
-    <footer className="border-t border-border-soft py-7 transition-colors duration-300">
-      <Container className="flex flex-wrap items-center justify-between gap-2">
-        <p className="text-[12px] text-foreground-mute">
+    <footer className="border-t border-section-line">
+      <div className="mx-auto flex max-w-page flex-wrap justify-between gap-4 p-6 text-[13px] text-muted">
+        <span>
           © {new Date().getFullYear()} {site.name}
-        </p>
-        <p className="text-[12px] text-foreground-mute">{site.footerNote}</p>
-      </Container>
+        </span>
+        <span className="font-mono">{site.footerNote}</span>
+      </div>
     </footer>
   );
 }

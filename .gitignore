@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# design reference files (not part of the site)
+portfolio-design-reference.html
+CLAUDE_CODE_PROMPT.md
+
+# service-account / credential key files
+*-key.json
+*.key.json
+*credentials*.json
+service-account*.json

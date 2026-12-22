@@ -29,7 +29,7 @@ export function ThemeToggle() {
       aria-checked={isDark}
       aria-label="Toggle dark mode"
       onClick={() => setTheme(isDark ? "light" : "dark")}
-      className="relative h-[23px] w-[42px] flex-none cursor-pointer rounded-full border border-border-strong bg-chip transition-colors duration-300"
+      className="relative h-[23px] w-[42px] flex-none cursor-pointer rounded-full border border-tag-line bg-card transition-colors duration-300"
     >
       <span
         aria-hidden="true"

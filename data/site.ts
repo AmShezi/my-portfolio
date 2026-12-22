@@ -7,6 +7,7 @@ import type { SiteConfig } from "./types";
  */
 export const site: SiteConfig = {
   name: "Shahzad Anwar",
+  initials: "SA",
   role: "MERN Stack Developer (Frontend-Focused)",
   // TODO: update to the real production URL after deploying to Vercel
   url: "https://shezy.vercel.app",
@@ -25,41 +26,69 @@ export const site: SiteConfig = {
     "Portfolio",
   ],
   hero: {
-    eyebrow: "MERN Stack Developer · Next.js · React · TypeScript · Node.js",
-    headline: "Shahzad Anwar.",
-    tagline: "I build things for the web.",
+    availability: "Available for new projects · PKT (UTC+5)",
+    headline: "I build fast, reliable web apps for",
+    headlineAccent: "real businesses.",
     subtext:
-      "5+ years building production web apps — real estate, online auctions, logistics, CRM and SaaS products — for real customers in the UK, Ireland and Libya.",
-  },
-  about: {
-    paragraphs: [
-      "I'm a MERN stack developer based in Multan, Pakistan, with a strong React and Next.js frontend (TypeScript, App Router, SSR/SSG) backed by hands-on Node.js/Express REST APIs, MongoDB and PostgreSQL data modelling, and deployments on AWS and Vercel. I care about the details — fast load times, honest interfaces, and code the next person can read.",
-      "I'm known for performance work, reusable component systems and mentoring: I raised Lighthouse performance scores by 35% on an enterprise SaaS platform, designed a TypeScript component library that made feature development ~25% faster, and own MERN features end to end — MongoDB models, Express APIs, Next.js UI and AWS/Vercel deployment.",
-    ],
+      "MERN & Next.js developer with 5+ years shipping real estate, auction, CRM and SaaS products for clients in the UK, Ireland and Libya. Now building with AI agents too.",
+    primaryCta: "See case studies →",
+    secondaryCta: "Book a 15-min call",
     stats: [
-      { value: 5, suffix: "+", label: "years experience" },
-      { value: 8, suffix: "+", label: "production platforms" },
-      { value: 3, label: "countries served" },
+      { value: "5+", label: "years in production" },
+      { value: "8+", label: "platforms shipped" },
+      { value: "3", label: "countries served" },
+      { value: "+35%", label: "Lighthouse gains" },
     ],
-    // portrait: "/images/portrait.jpg",
+    portrait: "/me.jpg",
     portraitAlt: "Portrait photo of Shahzad Anwar",
   },
+  stack: [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "PostgreSQL",
+    "React Native",
+    "AWS",
+    "Vercel",
+    "Claude / AI agents",
+  ],
+  work: {
+    heading: "Projects with real users.",
+    intro:
+      "Each card leads with the problem, my role and the result — then the stack.",
+  },
+  experience: {
+    heading: "Where I've shipped.",
+  },
+  about: {
+    heading: "Frontend-first, full-stack when it counts.",
+    paragraphs: [
+      "I'm based in Multan, Pakistan. I build React and Next.js frontends backed by Node.js/Express APIs, MongoDB and PostgreSQL, deployed on AWS and Vercel. I care about fast load times, honest interfaces and code the next person can read.",
+      "Currently exploring: building AI agents with Claude for real client workflows.",
+    ],
+  },
   contact: {
-    heading: "Let's build something.",
-    text: "I'm open to Full Stack, MERN and React/Next.js roles — remote (worldwide), or onsite/hybrid in Multan, Lahore or Islamabad. The fastest way to reach me is email.",
+    responseTime: "Replies within 24 hours",
+    heading: "Have a project in mind?",
+    text: "Open to freelance projects and Full Stack, MERN or Next.js roles — remote worldwide, or hybrid in Multan, Lahore or Islamabad.",
+    cvLabel: "Download CV (PDF)",
   },
   socials: [
     { label: "GitHub", href: "https://github.com/AmShezi" },
-    { label: "LinkedIn", href: "https://www.linkedin.com/in/amshezi" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/amshezi/" },
+    { label: "X / @CodeNameFury", href: "https://x.com/CodeNameFury" },
   ],
-  footerNote: "Built with Next.js — designed with care.",
+  footerNote: "Built with Next.js · Multan, PK",
   cvUrl: "/cv/Shahzad-Anwar-CV.pdf",
 };
 
-/** Section links shown in the navbar (Contact is the pill CTA). */
+/** Section links shown in the navbar. */
 export const navItems = [
   { id: "work", label: "Work" },
-  { id: "skills", label: "Skills" },
-  { id: "about", label: "About" },
   { id: "experience", label: "Experience" },
+  { id: "about", label: "About" },
+  { id: "contact", label: "Contact" },
 ] as const;

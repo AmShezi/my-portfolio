@@ -1,70 +1,33 @@
-import Image from "next/image";
 import { site } from "@/data/site";
-import { CountUp, Reveal } from "@/components/motion/motion-primitives";
-import { Container } from "@/components/ui/container";
+import { Eyebrow } from "@/components/ui/eyebrow";
+import { ImpactCards } from "@/components/sections/impact-cards";
 
 export function About() {
-  const { paragraphs, stats, portrait, portraitAlt } = site.about;
-
   return (
-    <section
-      id="about"
-      aria-labelledby="about-heading"
-      className="bg-background-alt py-20 transition-colors duration-300 md:py-[110px]"
-    >
-      <Container className="grid items-center gap-10 md:grid-cols-[320px_1fr] md:gap-[72px]">
-        <Reveal from="left" className="justify-self-center md:justify-self-start">
-          {portrait ? (
-            <Image
-              src={portrait}
-              alt={portraitAlt ?? `Portrait of ${site.name}`}
-              width={320}
-              height={380}
-              sizes="320px"
-              className="h-[380px] w-[320px] max-w-full rounded-3xl object-cover"
-            />
-          ) : (
-            <div
-              role="img"
-              aria-label="Portrait photo — coming soon"
-              className="stripe-placeholder-alt flex h-[380px] w-[320px] max-w-full items-center justify-center rounded-3xl"
-            >
-              <span className="font-mono text-[12px] text-foreground-mute">
-                portrait photo
-              </span>
-            </div>
-          )}
-        </Reveal>
-        <div className="flex flex-col gap-5">
-          <Reveal
-            as="h2"
-            id="about-heading"
-            className="text-[32px] font-bold tracking-[-0.02em] md:text-[44px]"
+    <section id="about" aria-labelledby="about-title" className="pt-[120px]">
+      <div className="grid grid-cols-1 items-stretch gap-4 desk:grid-cols-2">
+        <div
+          data-reveal
+          className="rounded-card border border-card-line bg-card p-7 desk:p-10"
+        >
+          <Eyebrow>03 — ABOUT</Eyebrow>
+          <h2
+            id="about-title"
+            className="mt-3 mb-5 text-[36px] leading-[1.15] font-semibold tracking-[-0.025em]"
           >
-            About me.
-          </Reveal>
-          {paragraphs.map((paragraph, i) => (
-            <Reveal
+            {site.about.heading}
+          </h2>
+          {site.about.paragraphs.map((paragraph, i) => (
+            <p
               key={paragraph}
-              as="p"
-              delay={140 + i * 60}
-              className="text-[17px] leading-[1.6] text-foreground-sub text-pretty md:text-[19px]"
+              className={`text-[16px] leading-[1.7] text-muted ${i > 0 ? "mt-4" : ""}`}
             >
               {paragraph}
-            </Reveal>
+            </p>
           ))}
-          <Reveal delay={200} className="mt-3 flex flex-wrap gap-8 md:gap-12">
-            {stats.map((stat) => (
-              <div key={stat.label}>
-                <p className="text-[36px] font-bold tracking-[-0.02em]">
-                  <CountUp value={stat.value} suffix={stat.suffix ?? ""} />
-                </p>
-                <p className="text-[14px] text-foreground-mute">{stat.label}</p>
-              </div>
-            ))}
-          </Reveal>
         </div>
-      </Container>
+        <ImpactCards />
+      </div>
     </section>
   );
 }

@@ -1,10 +1,11 @@
-import { RevealScope } from "@/components/motion/motion-primitives";
+import { RevealScope } from "@/components/motion/reveal";
 import { About } from "@/components/sections/about";
-import { Contact } from "@/components/sections/contact";
-import { Experience } from "@/components/sections/experience";
+import { ContactCTA } from "@/components/sections/contact-cta";
+import { ExperienceTimeline } from "@/components/sections/experience-timeline";
 import { Hero } from "@/components/sections/hero";
-import { Skills } from "@/components/sections/skills";
-import { Work } from "@/components/sections/work";
+import { ProjectsBento } from "@/components/sections/projects-bento";
+import { StackStrip } from "@/components/sections/stack-strip";
+import { Container } from "@/components/ui/container";
 import { site } from "@/data/site";
 
 const personJsonLd = {
@@ -30,14 +31,16 @@ export default function HomePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
       />
-      <Hero />
-      <RevealScope>
-        <Work />
-        <Skills />
-        <About />
-        <Experience />
-        <Contact />
-      </RevealScope>
+      <Container>
+        <Hero />
+        <StackStrip />
+        <RevealScope>
+          <ProjectsBento />
+          <ExperienceTimeline />
+          <About />
+          <ContactCTA />
+        </RevealScope>
+      </Container>
     </>
   );
 }

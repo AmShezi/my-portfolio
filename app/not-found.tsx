@@ -12,7 +12,7 @@ export default function NotFound() {
       <h1 className="mt-3 text-[40px] leading-[1.05] font-bold tracking-[-0.03em] md:text-[64px]">
         This page doesn&apos;t exist.
       </h1>
-      <p className="mt-5 max-w-[480px] text-[19px] leading-[1.5] text-foreground-sub text-pretty">
+      <p className="mt-5 max-w-[480px] text-[19px] leading-[1.5] text-muted text-pretty">
         The link may be broken, or the page may have moved. Let&apos;s get you
         back on track.
       </p>

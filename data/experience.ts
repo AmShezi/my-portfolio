@@ -5,7 +5,10 @@ export const experience: ExperienceItem[] = [
   {
     role: "Next.js Developer",
     company: "Genesis IT Lab",
-    period: "Mar 2025 — Present",
+    period: "Mar 2025 — Now",
+    place: "Remote",
+    summary:
+      "Full-stack features end to end; a reusable TypeScript component library that cut feature time by ~25%.",
     location: "Islamabad, Pakistan (Remote)",
     highlights: [
       "Build full-stack features end to end: MongoDB data models, Node.js/Express REST APIs and Next.js (App Router) frontends.",
@@ -16,8 +19,12 @@ export const experience: ExperienceItem[] = [
   },
   {
     role: "Senior React Developer",
-    company: "IGS Software Solutions (Turing Nova)",
+    company: "IGS Software Solutions",
+    // Formerly listed as "IGS Software Solutions (Turing Nova)"
     period: "Dec 2023 — Jan 2025",
+    place: "Multan",
+    summary:
+      "Scaled 3+ enterprise SaaS modules; raised Lighthouse scores by 35%; led a Redux Toolkit refactor and mentored juniors.",
     location: "Multan, Pakistan (On-site)",
     highlights: [
       "Built and scaled 3+ modules of an enterprise SaaS platform using React and Next.js.",
@@ -31,6 +38,9 @@ export const experience: ExperienceItem[] = [
     role: "MERN Stack Developer",
     company: "Musketeers Tech",
     period: "Jun 2022 — Oct 2023",
+    place: "Remote",
+    summary:
+      "Built and maintained production MERN apps and secure Node.js REST APIs.",
     location: "Lahore, Pakistan (Remote)",
     highlights: [
       "Developed and maintained full-stack MERN applications (MongoDB, Express, React, Node.js) running in production.",
@@ -43,6 +53,9 @@ export const experience: ExperienceItem[] = [
     role: "React Developer",
     company: "Technovez",
     period: "May 2020 — Apr 2022",
+    place: "Multan",
+    summary:
+      "Responsive React UIs for 4+ client projects, from Figma to production.",
     location: "Multan, Pakistan (On-site)",
     highlights: [
       "Built responsive React UIs for 4+ client projects, integrating REST APIs for dynamic data.",

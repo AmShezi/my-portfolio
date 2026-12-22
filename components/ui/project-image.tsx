@@ -9,7 +9,8 @@ type ProjectImageProps = {
   variant?: "card" | "detail";
   className?: string;
   sizes?: string;
-  priority?: boolean;
+  /** Load immediately instead of lazily, for an image that is visible on first load */
+  eager?: boolean;
 };
 
 /**
@@ -23,13 +24,13 @@ export function ProjectImage({
   variant = "card",
   className,
   sizes,
-  priority,
+  eager = false,
 }: ProjectImageProps) {
   // Screenshots are captured at 16:9, so both frames use that ratio and show
   // the whole image. `object-top` keeps the site's header in view if an image
   // with a different ratio is ever dropped in.
   const shape =
-    variant === "card" ? "aspect-video rounded-xl" : "aspect-video rounded-[20px]";
+    variant === "card" ? "aspect-video rounded-xl" : "aspect-video rounded-card";
 
   if (!image) {
     return (
@@ -42,7 +43,7 @@ export function ProjectImage({
           className,
         )}
       >
-        <span className="font-mono text-[12px] text-foreground-mute">
+        <span className="font-mono text-[12px] text-placeholder">
           {placeholderLabel}
         </span>
       </div>
@@ -50,13 +51,13 @@ export function ProjectImage({
   }
 
   return (
-    <div className={cn("relative w-full overflow-hidden", shape, className)}>
+    <div className={cn("relative w-full overflow-hidden bg-media", shape, className)}>
       <Image
         src={image}
         alt={alt}
         fill
         sizes={sizes ?? "(max-width: 768px) 100vw, 480px"}
-        priority={priority}
+        loading={eager ? "eager" : undefined}
         className="object-cover object-top"
       />
     </div>

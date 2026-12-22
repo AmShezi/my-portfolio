@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
+/** Page-width wrapper: max 1200px with 24px side padding. */
 export function Container({
   className,
   children,
@@ -9,7 +10,7 @@ export function Container({
   children: ReactNode;
 }) {
   return (
-    <div className={cn("mx-auto w-full max-w-[1024px] px-6", className)}>
+    <div className={cn("mx-auto w-full max-w-page px-6", className)}>
       {children}
     </div>
   );
